@@ -153,6 +153,9 @@ def get_multilca_data_objs(
     functional_units=Dict[str, dict], method_config=Dict[str, Union[list, dict]]
 ) -> List[DatapackageBase]:
     """Get all the datapackages needed for a complete MultiLCA calculation."""
+
+    databases.clean()
+
     input_database_names = set()
 
     for v_dict in functional_units.values():
